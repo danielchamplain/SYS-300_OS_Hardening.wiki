@@ -2,13 +2,13 @@
 
 ## Steps to be done before setting up accounts
 * vim /etc/login.defs
-** Change the "PASS_MAX_DAYS = 90"
-** Change the "PASS_MIN_DAYS = 14"
-** Change the "PASS_WARN_AGE = 7"
+* Change the "PASS_MAX_DAYS = 90"
+* Change the "PASS_MIN_DAYS = 14"
+* Change the "PASS_WARN_AGE = 7"
 * vim /etc/default/useradd
-** SHELL=/bin/bash
-** INACTIVE=0
-** SKEL=/etc/skel
+* SHELL=/bin/bash
+* INACTIVE=0
+* SKEL=/etc/skel
 
 ## Steps to do.
 * mkdir /etc/skel/Pictures
@@ -19,10 +19,10 @@
 
 ## Next is to change this login.defs file.
 * vim /etc/login.defs
-** Change the "PASS_MAX_DAYS = 90"
-** Change the "PASS_MIN_DAYS = 14"
-** Change the "PASS_WARN_AGE = 7"
-** chage -I 90 testuser
+* Change the "PASS_MAX_DAYS = 90"
+* Change the "PASS_MIN_DAYS = 14"
+* Change the "PASS_WARN_AGE = 7"
+* chage -I 90 testuser
 
 *Next reboot
 
